@@ -1,0 +1,53 @@
+
+body {
+  font-family: "Lucida Console", "Courier New", monospace;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  width: 300px;
+  margin: 100px auto;
+  padding: 50px;
+  background: rgb(192, 226, 236);
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+input {
+  width: 100%;
+  padding: 5px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #bbf3bd;
+  color: white;
+  border-radius: 5px;
+  border-color: #bbf3bd;
+  cursor: pointer;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+button:hover {
+  background-color: #52b657;
+}
+.message {
+  margin-top: 10px;
+  color: rgb(118, 116, 116);
+  font-size: 12px;
+}
+#login-message,
+#register-message {
+  min-height: 20px;
+}
+a {
+  color: #52b657;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
